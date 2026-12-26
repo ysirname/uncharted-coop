@@ -16,3 +16,6 @@ Built a single-DLL (`uncharted_pc_coop.dll`, C++20 / ClangCL, `/MT` static CRT) 
 
 ### What is NOT included
 - No copyrighted game binaries, assets, dumps, logs, or personal configuration files (`coop_lan.ini`). Source contains offsets/hooks and networking only.
+
+### Showcase Video:
+https://streama.in/WEulpzGOJNbNrAb/watch
