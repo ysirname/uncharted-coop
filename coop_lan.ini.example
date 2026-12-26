@@ -1,0 +1,19 @@
+# Optional config — copy to coop_lan.ini right beside uncharted_pc_coop.dll.
+# Leave deleted or empty for automatic Same-PC and Same-Wi-Fi LAN discovery!
+
+# mode = auto | host | guest | local
+#   auto  = Same-PC loopback + Same-Wi-Fi UDP broadcast auto-discovery (default)
+#   host  = Force Host / Nate (accepts direct incoming connections from a remote Guest)
+#   guest = Force Guest / Elena (connects to peer_ip or searches LAN)
+#   local = Same-PC loopback only (27015 Host / 27016 Guest)
+mode=auto
+
+# peer_ip = Friend's IPv4 address or hostname (Tailscale / ZeroTier / Radmin VPN / public IP).
+# Required only across different Wi-Fi networks / routers. Leave blank on the Host if needed.
+peer_ip=
+
+# port = Base UDP port (default 27015). Forward UDP on router if not using a VPN.
+port=27015
+
+# peer_port = Optional remote port override (leave blank for automatic).
+peer_port=
